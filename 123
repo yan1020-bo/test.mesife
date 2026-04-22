@@ -3,43 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>愛菲爾中科店-完工好評領取</title>
+    <title>愛菲爾中科店-好評回饋領取</title>
+    
     <style>
-        body { font-family: sans-serif; text-align: center; background: #f4f4f4; padding: 20px; }
-        .container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-        img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
-        .copy-box { background: #fff9e6; border: 1px dashed #ffcc00; padding: 15px; margin: 15px 0; border-radius: 8px; cursor: pointer; position: relative; }
-        .copy-box:active { background: #ffe680; }
-        .btn { display: block; background: #e60012; color: white; padding: 15px; text-decoration: none; border-radius: 30px; font-weight: bold; margin-top: 20px; }
-        .hint { font-size: 12px; color: #888; margin-top: 5px; }
+        body { font-family: "Microsoft JhengHei", sans-serif; text-align: center; background: #f0f2f5; padding: 15px; color: #333; }
+        .container { max-width: 480px; margin: auto; background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h2 { color: #e60012; margin-bottom: 10px; font-size: 22px; }
+        .main-img { width: 100%; border-radius: 12px; margin-bottom: 20px; border: 1px solid #eee; display: block; }
+        .section-title { text-align: left; font-weight: bold; margin: 20px 0 10px 5px; color: #555; border-left: 4px solid #e60012; padding-left: 10px; }
+        .copy-box { background: #fffcf0; border: 1.5px dashed #ffcc00; padding: 18px; margin-bottom: 12px; border-radius: 12px; cursor: pointer; text-align: left; font-size: 16px; transition: 0.2s; }
+        .copy-box:active { background: #ffeeb3; transform: scale(0.98); }
+        .hint { display: block; font-size: 11px; color: #999; margin-top: 8px; text-align: right; }
+        .btn { display: block; padding: 16px; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 18px; margin: 15px 0; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; text-align: center; box-sizing: border-box; }
+        .btn-google { background: #e60012; color: white; }
+        .btn-line { background: #06C755; color: white; }
+        .btn-blue { background: #4285F4; color: white; border: none; width: 100%; cursor: pointer; }
+        .btn:active { transform: translateY(2px); }
+        #album-hint { padding: 30px 15px; background: #f9f9f9; border-radius: 12px; color: #999; font-size: 14px; margin: 15px 0; border: 1px dashed #ddd; }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h2>🎉 恭喜新家圓滿完工</h2>
-    <img src="你的照片網址.jpg" alt="完工照">
-    
-    <p>請點擊下方文案即可<b>自動複製</b>：</p>
+    <h2>🎊 恭喜新家圓滿完工</h2>
+    <p style="color:#666; font-size:14px;">感謝您選擇愛菲爾中科店，為您準備了專屬回饋</p>
 
+    <img src="store.jpg" class="main-img" alt="案場美圖">
+
+    <div id="dynamic-zone">
+        <div id="album-hint">
+            📸 專屬完工相簿下載<br>
+            <span style="font-size:12px;">(請透過設計師提供的專屬連結進入)</span>
+        </div>
+    </div>
+
+    <p style="font-weight: bold; margin-top: 25px;">👇 點擊下方文案即可自動複製內容：</p>
+
+    <div class="section-title">✨ 收納機能推薦</div>
     <div class="copy-box" onclick="copyText('這次在愛菲爾中科店做的系統櫃收納真的救了我的客廳！質感超棒，大推設計師的專業規劃。')">
-        這次在愛菲爾中科店做的系統櫃收納真的救了我的客廳！質感超棒，大推設計師的專業規劃。<br>
-        <span class="hint">(點擊複製)</span>
+        這次在愛菲爾中科店做的系統櫃收納真的救了我的客廳！質感超棒，大推設計師的專業規劃。
+        <span class="hint">📋 點擊複製文案</span>
     </div>
 
-    <div class="copy-box" onclick="copyText('很放心的裝修體驗！中科店工期控管精準，施工現場整潔，愛菲爾的品質與售後服務讓人很安心。')">
-        很放心的裝修體驗！中科店工期控管精準，施工現場整潔，愛菲爾的品質與售後服務讓人很安心。<br>
-        <span class="hint">(點擊複製)</span>
+    <div class="copy-box" onclick="copyText('終於告別雜亂了！愛菲爾中科店的櫃體五金細節處理得很好，板材完全沒有異味，推推！')">
+        終於告別雜亂了！愛菲爾中科店的櫃體五金細節處理得很好，板材完全沒有異味，推推！
+        <span class="hint">📋 點擊複製文案</span>
     </div>
 
-    <a href="https://g.page/r/CW0POE-0us90EBM/review" class="btn">👉 前往 Google 貼上好評</a>
+    <div class="section-title">🎨 設計美感推薦</div>
+    <div class="copy-box" onclick="copyText('設計師很有耐心聽我的需求，完工後的氛圍完全就是我想要的夢想家，質感真的沒話說。')">
+        設計師很有耐心聽我的需求，完工後的氛圍完全就是我想要的夢想家，質感真的沒話說。
+        <span class="hint">📋 點擊複製文案</span>
+    </div>
+
+    <a href="https://search.google.com/local/writereview?placeid=ChIJ6ZYvQPoVaTQRljFdaqrD6fs" class="btn btn-google" target="_blank">👉 前往 Google 貼上好評</a>
+
+    
+    <p style="font-size: 12px; color: #999; margin-top: 20px;">Eiffel Interior Design - 中科店</p>
 </div>
 
 <script>
+    // 處理雲端連結邏輯
+    const urlParams = new URLSearchParams(window.location.search);
+    const folderId = urlParams.get('f');
+    const dynamicZone = document.getElementById('dynamic-zone');
+
+    if (folderId && folderId.length > 5) {
+        dynamicZone.innerHTML = `
+            <div style="padding: 20px; border: 2px solid #4285F4; border-radius: 15px; background: #f0f7ff; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 15px 0;">
+                <p style="font-weight:bold; color:#4285F4; margin: 0 0 15px 0; width: 100%; text-align: center;">✅ 您的專屬相簿已準備就緒</p>
+                <a href="https://drive.google.com/drive/folders/${folderId}" target="_blank" class="btn btn-blue" style="margin: 0; width: 100%; display: block;">
+                    📸 點我下載您的完工美照
+                </a>
+            </div>
+        `;
+    }
+
+    // 複製功能的邏輯
     function copyText(text) {
-        navigator.clipboard.writeText(text).then(() => {
-            alert("文案已複製！請前往 Google 貼上即可。");
-        });
+        if (navigator.clipboard) {
+            navigator.clipboard.writeText(text).then(function() {
+                alert("✅ 文案已複製成功！\n\n請點擊下方紅按鈕前往 Google 評論，\n直接「貼上」並給予五星好評即可！");
+            });
+        } else {
+            var textArea = document.createElement("textarea");
+            textArea.value = text;
+            document.body.appendChild(textArea);
+            textArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textArea);
+            alert("✅ 文案已複製成功！");
+        }
     }
 </script>
 
